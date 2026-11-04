@@ -1,0 +1,4 @@
+# Restaurant AI Agent Requirements
+langgraph>=1.0.0
+langgraph-checkpoint>=3.0.0
+typing-extensions>=4.16.0
