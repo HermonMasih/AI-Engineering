@@ -1,6 +1,6 @@
 # AI Engineering
 
-This project is a small Python example that uses the Groq API to answer user questions through a structured prompt and a Pydantic response model.
+This project is a small Python example that uses the Groq API to answer user questions through a structured prompt and a Pydantic response model
 
 ## Project Structure
 
@@ -10,6 +10,8 @@ This project is a small Python example that uses the Groq API to answer user que
 - README.md: project documentation.
 
 ## Setup
+
+### Python app
 
 1. Create and activate a virtual environment:
    - python -m venv .venv
@@ -33,6 +35,6 @@ You will be prompted to enter a question. The program will send it to the Groq m
 
 ## Notes
 
-- This project requires a valid Groq API key.
+- This project requires a valid Groq API key for the Python app.
 - The current script uses the model openai/gpt-oss-120b.
 - The response is validated with a Pydantic model defined in pydantic_testing.py.
